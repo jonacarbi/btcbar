@@ -1,0 +1,12 @@
+.DS_Store
+.codegraph/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.app
+*.ipa
+*.dSYM
+*.swp
+.env
+.env.*
